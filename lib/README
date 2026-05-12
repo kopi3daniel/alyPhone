@@ -44,3 +44,165 @@ libraries by scanning project source files.
 
 More information about PlatformIO Library Dependency Finder
 - https://docs.platformio.org/page/librarymanager/ldf.html
+
+
+
+
+## 📄 FICHIER COMPLET : `lib/README.md`
+
+```markdown
+# 📚 Bibliothèques externes - Téléphone LoRa
+
+Ce dossier contient les bibliothèques tierces utilisées par le projet.
+
+---
+
+## 📋 Bibliothèques utilisées
+
+| Bibliothèque | Version | Licence | Description |
+|-------------|---------|---------|-------------|
+| **RadioLib** | ^6.4.0 | MIT | Communication LoRa (SX1278) |
+| **Adafruit SSD1306** | ^2.5.7 | BSD | Driver écran OLED SSD1306 |
+| **Adafruit GFX** | ^1.11.9 | BSD | Bibliothèque graphique |
+
+---
+
+## 🔧 Gestion automatique
+
+Ces bibliothèques sont gérées **automatiquement** par PlatformIO via le fichier `platformio.ini` :
+
+```ini
+lib_deps = 
+    jgromes/RadioLib @ ^6.4.0
+    adafruit/Adafruit SSD1306 @ ^2.5.7
+    adafruit/Adafruit GFX Library @ ^1.11.9
+```
+
+**Vous n'avez rien à faire** : PlatformIO télécharge et installe ces bibliothèques automatiquement lors de la compilation.
+
+---
+
+## 📥 Installation manuelle (si nécessaire)
+
+Si vous ne souhaitez pas utiliser PlatformIO :
+
+### RadioLib
+
+```bash
+git clone https://github.com/jgromes/RadioLib.git
+cp -r RadioLib/src lib/RadioLib/
+```
+
+### Adafruit SSD1306
+
+```bash
+git clone https://github.com/adafruit/Adafruit_SSD1306.git
+cp -r Adafruit_SSD1306 lib/Adafruit_SSD1306/
+```
+
+### Adafruit GFX
+
+```bash
+git clone https://github.com/adafruit/Adafruit-GFX-Library.git
+cp -r Adafruit-GFX-Library lib/Adafruit_GFX/
+```
+
+---
+
+## 📄 Licences des bibliothèques
+
+### RadioLib (MIT)
+
+```
+Copyright (c) 2019 Jan Gromeš
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction...
+```
+
+🔗 [Licence complète](https://github.com/jgromes/RadioLib/blob/master/LICENSE)
+
+### Adafruit SSD1306 (BSD)
+
+```
+Copyright (c) 2012, Adafruit Industries
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met...
+```
+
+🔗 [Licence complète](https://github.com/adafruit/Adafruit_SSD1306/blob/master/license.txt)
+
+### Adafruit GFX (BSD)
+
+```
+Copyright (c) 2013 Adafruit Industries
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met...
+```
+
+🔗 [Licence complète](https://github.com/adafruit/Adafruit-GFX-Library/blob/master/license.txt)
+
+---
+
+## ⚠️ Note importante
+
+Ces bibliothèques sont fournies sous leurs propres licences respectives. 
+Le projet Téléphone LoRa est sous licence MIT, mais les bibliothèques 
+incluses conservent leurs licences d'origine.
+
+Veuillez respecter les conditions de chaque licence si vous redistribuez ce projet.
+
+---
+
+## 🔗 Liens
+
+- [RadioLib GitHub](https://github.com/jgromes/RadioLib)
+- [Adafruit SSD1306 GitHub](https://github.com/adafruit/Adafruit_SSD1306)
+- [Adafruit GFX GitHub](https://github.com/adafruit/Adafruit-GFX-Library)
+```
+
+---
+
+## ✅ FICHIER CRÉÉ
+
+| Fichier | Lignes |
+|---------|--------|
+| `lib/README.md` | ~100 |
+
+---
+
+## 📁 Structure finale du dossier `lib/`
+
+```
+lib/
+├── 📄 README.md              # Documentation des bibliothèques
+├── 📁 RadioLib/               # Téléchargé automatiquement par PlatformIO
+├── 📁 Adafruit_SSD1306/       # Téléchargé automatiquement par PlatformIO
+└── 📁 Adafruit_GFX/           # Téléchargé automatiquement par PlatformIO
+```
+
+---
+
+## 📊 PROJET FINAL COMPLET
+
+| Catégorie | Fichiers | Lignes |
+|-----------|----------|--------|
+| Configuration | 4 fichiers | ~900 |
+| Drivers | 10 fichiers | 3 400 |
+| Protocoles | 8 fichiers | 2 900 |
+| Écrans | 12 fichiers | 3 100 |
+| Widgets | 10 fichiers | 2 300 |
+| Utilitaires | 10 fichiers | 2 280 |
+| Principal | 1 fichier | 600 |
+| Tests | 4 fichiers | 1 780 |
+| Documentation | 4 fichiers | 2 700 |
+| Outils | 2 fichiers | 1 050 |
+| Licence + Readme | 3 fichiers | 530 |
+| **TOTAL** | **~68 fichiers** | **~21 540 lignes** |
+
+---
